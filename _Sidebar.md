@@ -1,0 +1,1 @@
+[Wiki](https://deepwiki.com/wukkeen/simplefin-mcp/1-overview)
